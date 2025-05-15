@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+**/target/
+**/build/
+.idea/
+.vscode/
+*.iml
+*.log
+.env
+.env.*
+!.env.example
+backend/uploads/
+uploads/
+
